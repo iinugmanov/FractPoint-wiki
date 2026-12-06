@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="481.9pt" height="482.20000000000005pt" viewBox="0 0 481.9 482.20000000000005">
+<rect x="0" y="0" width="481.9" height="482.20000000000005" fill="#ffffff"/>
+<rect x="0.50" y="0.50" width="480.90" height="189.10" rx="0" fill="#ffffff" stroke="#444" stroke-width="0.8"/>
+<rect x="0.50" y="189.60" width="480.90" height="292.10" rx="0" fill="#ffffff" stroke="#444" stroke-width="0.8"/>
+<rect x="0.50" y="0.50" width="24.00" height="189.10" rx="0" fill="#e9e9e9" stroke="#444" stroke-width="0.8"/>
+<rect x="0.50" y="189.60" width="24.00" height="292.10" rx="0" fill="#e9e9e9" stroke="#444" stroke-width="0.8"/>
+<path d="M150.00,31.00 L150.00,41.00" fill="none" stroke="#222222" stroke-width="0.9"/>
+<path d="M146.80,41.00 L150.00,48.00 L153.20,41.00 Z" fill="#222222" stroke="#222222" stroke-width="0.5"/>
+<path d="M150.00,82.60 L150.00,92.60" fill="none" stroke="#222222" stroke-width="0.9"/>
+<path d="M146.80,92.60 L150.00,99.60 L153.20,92.60 Z" fill="#222222" stroke="#222222" stroke-width="0.5"/>
+<path d="M150.00,131.60 L150.00,141.60" fill="none" stroke="#222222" stroke-width="0.9"/>
+<path d="M146.80,141.60 L150.00,148.60 L153.20,141.60 Z" fill="#222222" stroke="#222222" stroke-width="0.5"/>
+<path d="M150.00,180.60 L150.00,196.60" fill="none" stroke="#222222" stroke-width="0.9"/>
+<path d="M146.80,196.60 L150.00,203.60 L153.20,196.60 Z" fill="#222222" stroke="#222222" stroke-width="0.5"/>
+<path d="M150.00,235.60 L150.00,245.60" fill="none" stroke="#222222" stroke-width="0.9"/>
+<path d="M146.80,245.60 L150.00,252.60 L153.20,245.60 Z" fill="#222222" stroke="#222222" stroke-width="0.5"/>
+<path d="M150.00,284.60 L150.00,294.60" fill="none" stroke="#222222" stroke-width="0.9"/>
+<path d="M146.80,294.60 L150.00,301.60 L153.20,294.60 Z" fill="#222222" stroke="#222222" stroke-width="0.5"/>
+<path d="M150.00,333.60 L150.00,343.60" fill="none" stroke="#222222" stroke-width="0.9"/>
+<path d="M146.80,343.60 L150.00,350.60 L153.20,343.60 Z" fill="#222222" stroke="#222222" stroke-width="0.5"/>
+<path d="M150.00,385.20 L150.00,395.20" fill="none" stroke="#222222" stroke-width="0.9"/>
+<path d="M146.80,395.20 L150.00,402.20 L153.20,395.20 Z" fill="#222222" stroke="#222222" stroke-width="0.5"/>
+<path d="M150.00,434.20 L150.00,445.20" fill="none" stroke="#222222" stroke-width="0.9"/>
+<path d="M146.80,445.20 L150.00,452.20 L153.20,445.20 Z" fill="#222222" stroke="#222222" stroke-width="0.5"/>
+<path d="M290.00,171.60 L257.00,171.60" fill="none" stroke="#222222" stroke-width="0.9" stroke-dasharray="3,2.5"/>
+<path d="M257.00,168.40 L250.00,171.60 L257.00,174.80 Z" fill="#222222" stroke="#222222" stroke-width="0.5"/>
+<path d="M250.00,157.60 L278.00,157.60 L278.00,80.97 L290.00,80.97" fill="none" stroke="#222222" stroke-width="0.9" stroke-dasharray="3,2.5"/>
+<path d="M259.00,233.57 L290.00,233.57" fill="none" stroke="#222222" stroke-width="0.9" stroke-dasharray="3,2.5"/>
+<path d="M250.00,367.90 L278.00,367.90 L278.00,374.68 L290.00,374.68" fill="none" stroke="#222222" stroke-width="0.9" stroke-dasharray="3,2.5"/>
+<rect x="41.0" y="196.6" width="218.0" height="144.00000000000003" rx="8" fill="none" stroke="#555" stroke-width="0.8" stroke-dasharray="6,3,1.5,3"/>
+<circle cx="150" cy="21" r="10" fill="#c8e6c9" stroke="#2e7d32" stroke-width="1.3"/>
+<rect x="50.00" y="48.00" width="200.00" height="34.60" rx="6" ry="6" fill="#eaf1fb" stroke="#1f3b63" stroke-width="0.9"/>
+<rect x="50.00" y="99.60" width="200.00" height="32.00" rx="6" ry="6" fill="#eaf1fb" stroke="#1f3b63" stroke-width="0.9"/>
+<rect x="50.00" y="148.60" width="200.00" height="32.00" rx="6" ry="6" fill="#eaf1fb" stroke="#1f3b63" stroke-width="0.9"/>
+<rect x="50.00" y="203.60" width="200.00" height="32.00" rx="6" ry="6" fill="#eaf1fb" stroke="#1f3b63" stroke-width="0.9"/>
+<rect x="50.00" y="252.60" width="200.00" height="32.00" rx="6" ry="6" fill="#eaf1fb" stroke="#1f3b63" stroke-width="0.9"/>
+<rect x="50.00" y="301.60" width="200.00" height="32.00" rx="6" ry="6" fill="#eaf1fb" stroke="#1f3b63" stroke-width="0.9"/>
+<rect x="50.00" y="350.60" width="200.00" height="34.60" rx="6" ry="6" fill="#f4f4f4" stroke="#7a7a7a" stroke-width="0.9" stroke-dasharray="4,2.5"/>
+<rect x="50.00" y="402.20" width="200.00" height="32.00" rx="6" ry="6" fill="#eaf1fb" stroke="#1f3b63" stroke-width="0.9"/>
+<circle cx="150" cy="462.20000000000005" r="10" fill="#ffcdd2" stroke="#c62828" stroke-width="3"/>
+<path d="M290.0,145.6 L402.0,145.6 L410.0,153.6 L410.0,181.6 L290.0,181.6 Z" fill="#ffffff" stroke="#333" stroke-width="0.8"/><path d="M402.0,145.6 L402.0,153.6 L410.0,153.6" fill="none" stroke="#333" stroke-width="0.8"/>
+<path d="M298,46.0 L290,46.0 L290,115.94999999999999 L298,115.94999999999999" fill="none" stroke="#555" stroke-width="0.8"/>
+<path d="M298,198.6 L290,198.6 L290,268.54999999999995 L298,268.54999999999995" fill="none" stroke="#555" stroke-width="0.8"/>
+<path d="M298,345.90000000000003 L290,345.90000000000003 L290,403.46000000000004 L298,403.46000000000004" fill="none" stroke="#555" stroke-width="0.8"/>
+<text x="165.00" y="24.25" font-family="'Times New Roman', Tinos, 'Liberation Serif', serif" font-size="10.5" text-anchor="start" fill="#000">Начало полевых работ</text>
+<text x="150.00" y="62.45" font-family="'Times New Roman', Tinos, 'Liberation Serif', serif" font-size="10.5" text-anchor="middle" fill="#000">Вынос пунктов наблюдения</text>
+<text x="150.00" y="73.94" font-family="'Times New Roman', Tinos, 'Liberation Serif', serif" font-size="9.5" text-anchor="middle" font-style="italic" fill="#333">выполняет смежная геодезия</text>
+<text x="150.00" y="118.36" font-family="'Times New Roman', Tinos, 'Liberation Serif', serif" font-size="10.5" text-anchor="middle" fill="#000">Регистрация стадий</text>
+<text x="150.00" y="167.35" font-family="'Times New Roman', Tinos, 'Liberation Serif', serif" font-size="10.5" text-anchor="middle" fill="#000">Приём полевых записей</text>
+<text x="150.00" y="222.35" font-family="'Times New Roman', Tinos, 'Liberation Serif', serif" font-size="10.5" text-anchor="middle" fill="#000">Контроль качества записей</text>
+<text x="150.00" y="271.35" font-family="'Times New Roman', Tinos, 'Liberation Serif', serif" font-size="10.5" text-anchor="middle" fill="#000">Фильтрация</text>
+<text x="150.00" y="320.36" font-family="'Times New Roman', Tinos, 'Liberation Serif', serif" font-size="10.5" text-anchor="middle" fill="#000">Суммирование (стек)</text>
+<text x="150.00" y="365.05" font-family="'Times New Roman', Tinos, 'Liberation Serif', serif" font-size="10.5" text-anchor="middle" fill="#000">Поправки</text>
+<text x="150.00" y="376.54" font-family="'Times New Roman', Tinos, 'Liberation Serif', serif" font-size="9.5" text-anchor="middle" font-style="italic" fill="#333">модуль остаётся постановкой</text>
+<text x="150.00" y="420.96" font-family="'Times New Roman', Tinos, 'Liberation Serif', serif" font-size="10.5" text-anchor="middle" fill="#000">Уточнение скорости</text>
+<text x="165.00" y="453.07" font-family="'Times New Roman', Tinos, 'Liberation Serif', serif" font-size="10.5" text-anchor="start" fill="#000">Переход к интерпретации</text>
+<text x="165.00" y="465.46" font-family="'Times New Roman', Tinos, 'Liberation Serif', serif" font-size="10.5" text-anchor="start" fill="#000">(см. схему локации и</text>
+<text x="165.00" y="477.85" font-family="'Times New Roman', Tinos, 'Liberation Serif', serif" font-size="10.5" text-anchor="start" fill="#000">плотности)</text>
+<text x="12.5" y="94.55" transform="rotate(-90 12.5 94.55)" font-family="'Times New Roman', Tinos, 'Liberation Serif', serif" font-size="10.5" text-anchor="middle" dominant-baseline="central" font-weight="bold">Фаза 3. Поле</text>
+<text x="12.5" y="335.65000000000003" transform="rotate(-90 12.5 335.65000000000003)" font-family="'Times New Roman', Tinos, 'Liberation Serif', serif" font-size="10.5" text-anchor="middle" dominant-baseline="central" font-weight="bold">Фаза 4. Камеральная обработка</text>
+<text x="350.00" y="160.66" font-family="'Times New Roman', Tinos, 'Liberation Serif', serif" font-size="10.5" text-anchor="middle" fill="#000">Записи BIN, SEG-Y,</text>
+<text x="350.00" y="173.05" font-family="'Times New Roman', Tinos, 'Liberation Serif', serif" font-size="10.5" text-anchor="middle" fill="#000">MiniSEED</text>
+<text x="294.00" y="59.45" font-family="'Times New Roman', Tinos, 'Liberation Serif', serif" font-size="10.5" text-anchor="start" fill="#000">Модуль «Импорт полевых данных» —</text>
+<text x="294.00" y="71.84" font-family="'Times New Roman', Tinos, 'Liberation Serif', serif" font-size="10.5" text-anchor="start" fill="#000">реализован. Преобразование форматов</text>
+<text x="294.00" y="84.23" font-family="'Times New Roman', Tinos, 'Liberation Serif', serif" font-size="10.5" text-anchor="start" fill="#000">в меню «Инструменты»: BIN → SEG-Y,</text>
+<text x="294.00" y="96.62" font-family="'Times New Roman', Tinos, 'Liberation Serif', serif" font-size="10.5" text-anchor="start" fill="#000">MiniSEED → Байкал XX,</text>
+<text x="294.00" y="109.01" font-family="'Times New Roman', Tinos, 'Liberation Serif', serif" font-size="10.5" text-anchor="start" fill="#000">Байкал-8HR → MiniSEED</text>
+<text x="294.00" y="212.05" font-family="'Times New Roman', Tinos, 'Liberation Serif', serif" font-size="10.5" text-anchor="start" fill="#000">Модуль «Обработка полевых данных»</text>
+<text x="294.00" y="224.44" font-family="'Times New Roman', Tinos, 'Liberation Serif', serif" font-size="10.5" text-anchor="start" fill="#000">— реализован. Функции работы с</text>
+<text x="294.00" y="236.83" font-family="'Times New Roman', Tinos, 'Liberation Serif', serif" font-size="10.5" text-anchor="start" fill="#000">сигналом закрыты отдельными</text>
+<text x="294.00" y="249.22" font-family="'Times New Roman', Tinos, 'Liberation Serif', serif" font-size="10.5" text-anchor="start" fill="#000">инструментами: спектр, отношение</text>
+<text x="294.00" y="261.61" font-family="'Times New Roman', Tinos, 'Liberation Serif', serif" font-size="10.5" text-anchor="start" fill="#000">сигнал/шум, просмотр трасс, фильтр</text>
+<text x="294.00" y="359.35" font-family="'Times New Roman', Tinos, 'Liberation Serif', serif" font-size="10.5" text-anchor="start" fill="#000">Модуль поправок по постановке не</text>
+<text x="294.00" y="371.74" font-family="'Times New Roman', Tinos, 'Liberation Serif', serif" font-size="10.5" text-anchor="start" fill="#000">собран. Высотная поправка</text>
+<text x="294.00" y="384.13" font-family="'Times New Roman', Tinos, 'Liberation Serif', serif" font-size="10.5" text-anchor="start" fill="#000">выполняется в окне «Детекция и</text>
+<text x="294.00" y="396.52" font-family="'Times New Roman', Tinos, 'Liberation Serif', serif" font-size="10.5" text-anchor="start" fill="#000">локация»</text>
+</svg>
