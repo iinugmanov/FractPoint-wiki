@@ -1,0 +1,78 @@
+{
+  "files": [
+    {
+      "rel": "diagrams/fig01_сквозной_процесс.png",
+      "enc": "diagrams__fig01_сквозной_процесс.png.b64"
+    },
+    {
+      "rel": "diagrams/fig02_состав_модулей.png",
+      "enc": "diagrams__fig02_состав_модулей.png.b64"
+    },
+    {
+      "rel": "diagrams/fig03_сверка_аппаратуры.png",
+      "enc": "diagrams__fig03_сверка_аппаратуры.png.b64"
+    },
+    {
+      "rel": "diagrams/fig04_приём_и_обработка.png",
+      "enc": "diagrams__fig04_приём_и_обработка.png.b64"
+    },
+    {
+      "rel": "diagrams/fig05_локация_и_плотность.png",
+      "enc": "diagrams__fig05_локация_и_плотность.png.b64"
+    },
+    {
+      "rel": "reports/FractPoint_BA_UML_FR_NFR_2026-09-03.docx",
+      "enc": "reports__FractPoint_BA_UML_FR_NFR_2026-09-03.docx.b64"
+    },
+    {
+      "rel": "reports/FractPoint_BA_UML_FR_NFR_2026-09-03.pdf",
+      "enc": "reports__FractPoint_BA_UML_FR_NFR_2026-09-03.pdf.b64"
+    },
+    {
+      "rel": "reports/FractPoint_CAL-001_delta_2026-09-18.docx",
+      "enc": "reports__FractPoint_CAL-001_delta_2026-09-18.docx.b64"
+    },
+    {
+      "rel": "reports/FractPoint_CAL-001_delta_2026-09-18.pdf",
+      "enc": "reports__FractPoint_CAL-001_delta_2026-09-18.pdf.b64"
+    },
+    {
+      "rel": "reports/FractPoint_delta_2026-10-04.docx",
+      "enc": "reports__FractPoint_delta_2026-10-04.docx.b64"
+    },
+    {
+      "rel": "reports/FractPoint_delta_2026-10-04.pdf",
+      "enc": "reports__FractPoint_delta_2026-10-04.pdf.b64"
+    },
+    {
+      "rel": "reports/FractPoint_Отчет_реализация_функционала_2026-12-04.docx",
+      "enc": "reports__FractPoint_Отчет_реализация_функционала_2026-12-04.docx.b64"
+    },
+    {
+      "rel": "reports/FractPoint_Отчет_реализация_функционала_2026-12-04.pdf",
+      "enc": "reports__FractPoint_Отчет_реализация_функционала_2026-12-04.pdf.b64"
+    },
+    {
+      "rel": "reports/Информационнй отчет 02_10.docx",
+      "parts": [
+        "reports__Информационнй отчет 02_10.docx.b64.part00",
+        "reports__Информационнй отчет 02_10.docx.b64.part01",
+        "reports__Информационнй отчет 02_10.docx.b64.part02",
+        "reports__Информационнй отчет 02_10.docx.b64.part03",
+        "reports__Информационнй отчет 02_10.docx.b64.part04",
+        "reports__Информационнй отчет 02_10.docx.b64.part05",
+        "reports__Информационнй отчет 02_10.docx.b64.part06"
+      ]
+    },
+    {
+      "rel": "reports/Информационный отчет 23_10.docx",
+      "parts": [
+        "reports__Информационный отчет 23_10.docx.b64.part00",
+        "reports__Информационный отчет 23_10.docx.b64.part01",
+        "reports__Информационный отчет 23_10.docx.b64.part02",
+        "reports__Информационный отчет 23_10.docx.b64.part03",
+        "reports__Информационный отчет 23_10.docx.b64.part04"
+      ]
+    }
+  ]
+}
