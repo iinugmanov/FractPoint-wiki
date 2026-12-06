@@ -1,0 +1,105 @@
+site_name: FractPoint — База знаний
+site_description: База знаний по настольной программе наземного микросейсмического мониторинга ГРП
+site_url: https://iinugmanov.github.io/FractPoint-wiki/
+repo_url: https://github.com/iinugmanov/FractPoint-wiki
+repo_name: iinugmanov/FractPoint-wiki
+edit_uri: ""
+
+theme:
+  name: material
+  language: ru
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Тёмная тема
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Светлая тема
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - toc.follow
+
+plugins:
+  - search:
+      lang:
+        - ru
+        - en
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.betterem
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+
+extra:
+  generator: false
+
+nav:
+  - Главная: index.md
+  - Обзор и процесс: overview.md
+  - Модули:
+      - Список: modules/index.md
+      - ARR-001: modules/arr-001.md
+      - CAL-001: modules/cal-001.md
+      - COMP-001: modules/comp-001.md
+      - CORR-001: modules/corr-001.md
+      - IO-001: modules/io-001.md
+      - LOC-001: modules/loc-001.md
+      - LOC-WIN: modules/loc-win.md
+      - MAP-001: modules/map-001.md
+      - PICK-001: modules/pick-001.md
+      - PROC-001: modules/proc-001.md
+      - STAT-001: modules/stat-001.md
+      - TRAJ-001: modules/traj-001.md
+  - Инструменты:
+      - Список: tools/index.md
+      - SPEC-001: tools/spec-001.md
+      - SNR-001: tools/snr-001.md
+      - VIEW-001: tools/view-001.md
+      - SIG-001: tools/sig-001.md
+      - CONV-001: tools/conv-001.md
+      - CONV-002: tools/conv-002.md
+      - CONV-003: tools/conv-003.md
+  - Инструкции: instructions/index.md
+  - Отчёты и расхождения: reports/index.md
+  - Глоссарий: glossary.md
+  - Для разработчиков:
+      - О разделе: developer/index.md
+      - Требования к платформе: developer/platform-requirements.md
+      - Формат проекта: developer/project-format.md
+      - Форматы данных: developer/data-formats.md
+      - Целевая архитектура: developer/target-architecture.md
+      - Задачи (TASKS): developer/TASKS.md
+      - Задачи Рамануджан: developer/TASKS-ramanujan.md
+      - TASK-PROC-STACK-001: developer/TASK-PROC-STACK-001.md

@@ -1,0 +1,5 @@
+wiki/site/
+wiki/docs/assets/diagrams/*.png
+wiki/docs/assets/reports/
+__pycache__/
+.venv/
